@@ -1,1 +1,1 @@
-Latest build is available at: http://128.138.222.156
+Latest build is available at: http://128.138.222.156/publish.htm
